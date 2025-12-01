@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOJGA TOP TEAM TRAINING CENTER</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body { background: #0d0d0d; color: white; }
+
+        /* HERO BACKGROUND FOTO DARI FOLDER */
+        .hero {
+            height: 100vh;
+            background: url('images/tinju.jpg') center/cover no-repeat;
+            display: flex; 
+            align-items: center; 
+            justify-content: center;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.9);
+        }
+
+        .class-card, .membership-card { 
+            background: #1a1a1a; 
+            border-radius: 10px; 
+            padding: 20px; 
+        }
+
+        #dashboard { display: none; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-dark bg-black navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">🥊 BOXING CLUB</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#about" class="nav-link">Tentang</a></li>
+                    <li class="nav-item"><a href="#kelas" class="nav-link">Program</a></li>
+                    <li class="nav-item"><a href="#membership" class="nav-link">Membership</a></li>
+                    <li class="nav-item"><a href="#daftar" class="nav-link">Daftar</a></li>
+                    <li class="nav-item"><a href="#login" class="nav-link">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero text-center text-white">
+        <div>
+            <h1 class="fw-bold display-3">JOJGA TOP TEAM TRAINING CENTER</h1>
+            <p>Bangun mental, fisik, dan disiplin bersama pelatih profesional.</p>
+            <a href="#membership" class="btn btn-danger btn-lg mt-3">Mulai Sekarang</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-5 text-center">
+        <div class="container">
+            <h2 class="mb-3">TENTANG KAMI</h2>
+            <p class="mx-auto" style="max-width:700px;">
+                Kami menyediakan pelatihan boxing profesional untuk pemula hingga petarung tingkat lanjut.
+                Fokus kami adalah teknik, stamina, dan pengembangan mental juara.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROGRAM -->
+    <section id="kelas" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">PROGRAM LATIHAN</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="class-card text-center">
+                        <h4>Basic Boxing</h4>
+                        <p>Teknik dasar, gerakan kaki, kombinasi pukulan.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="class-card text-center">
+                        <h4>Cardio Boxing</h4>
+                        <p>Latihan high-intensity untuk membentuk tubuh & stamina.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="class-card text-center">
+                        <h4>Pro Sparring</h4>
+                        <p>Sparring intensif untuk persiapan tanding.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEMBERSHIP -->
+    <section id="membership" class="py-5 bg-dark">
+        <div class="container">
+            <h2 class="text-center mb-4">PAKET MEMBERSHIP</h2>
+
+            <div class="row g-4">
+                <!-- Basic -->
+                <div class="col-md-4">
+                    <div class="membership-card text-center border border-secondary">
+                        <h3>Basic</h3>
+                        <h2 class="text-danger">Rp 299.000/bulan</h2>
+                        <p>8x latihan • Pelatih pendamping • Akses gym</p>
+                        <a 
+                          href="https://wa.me/6283894460623?text=Halo,%20saya%20ingin%20daftar%20paket%20Basic%20Rp%20299.000."
+                          class="btn btn-outline-danger w-100"
+                          target="_blank">
+                          Daftar
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pro Fighter -->
+                <div class="col-md-4">
+                    <div class="membership-card text-center bg-danger shadow-lg">
+                        <h3 class="text-white">Pro Fighter</h3>
+                        <h2 class="text-white">Rp 499.000/bulan</h2>
+                        <p>Sparring • 16x latihan • Free gloves • Teknik lanjutan</p>
+                        <a 
+                          href="https://wa.me/6283894460623?text=Halo,%20saya%20ingin%20daftar%20paket%20Pro%20Fighter%20Rp%20499.000."
+                          class="btn btn-light w-100"
+                          target="_blank">
+                          Daftar
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Premium Elite -->
+                <div class="col-md-4">
+                    <div class="membership-card text-center border border-secondary">
+                        <h3>Premium Elite</h3>
+                        <h2 class="text-danger">Rp 799.000/bulan</h2>
+                        <p>Unlimited • Personal trainer • Merchandise premium</p>
+                        <a 
+                          href="https://wa.me/6283894460623?text=Halo,%20saya%20ingin%20daftar%20paket%20Premium%20Elite%20Rp%20799.000."
+                          class="btn btn-outline-danger w-100"
+                          target="_blank">
+                          Daftar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM PENDAFTARAN -->
+    <section id="daftar" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">DAFTAR SEKARANG</h2>
+
+            <form id="formWa" class="mx-auto" style="max-width:500px;">
+                <input class="form-control mb-3" id="nama" placeholder="Nama Lengkap" required>
+                <input class="form-control mb-3" id="usia" type="number" placeholder="Usia" required>
+                <select class="form-control mb-3" id="paket">
+                    <option>Basic</option>
+                    <option>Pro Fighter</option>
+                    <option>Premium Elite</option>
+                </select>
+                <button class="btn btn-danger w-100">Kirim ke WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- LOGIN -->
+    <section id="login" class="py-5 bg-black">
+        <div class="container text-center">
+            <h2 class="mb-4">LOGIN MEMBER</h2>
+
+            <form id="loginForm" class="mx-auto" style="max-width:400px;">
+                <input class="form-control mb-3" id="user" placeholder="Nama">
+                <input class="form-control mb-3" id="pass" type="password" placeholder="Password">
+                <button class="btn btn-danger w-100">Masuk</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="py-5 bg-dark">
+        <div class="container">
+            <h2 class="mb-4">DASHBOARD MEMBER</h2>
+            <p><strong>Selamat datang, </strong><span id="namaMember"></span>!</p>
+
+            <h4>Absensi Hari Ini</h4>
+            <button class="btn btn-success" onclick="absen()">Absen Sekarang</button>
+            <p id="statusAbsen" class="mt-2"></p>
+
+            <h4 class="mt-4">Jadwal Latihan</h4>
+            <ul>
+                <li>Senin – Basic Class</li>
+                <li>Rabu – Cardio Boxing</li>
+                <li>Jumat – Sparring</li>
+            </ul>
+
+            <button class="btn btn-secondary mt-3" onclick="logout()">Logout</button>
+        </div>
+    </section>
+
+    <!-- JS -->
+    <script>
+        // FORM WHATSAPP (SUDAH DIGANTI NOMOR)
+        document.getElementById("formWa").addEventListener("submit", function(e) {
+            e.preventDefault();
+            let nama = document.getElementById("nama").value;
+            let usia = document.getElementById("usia").value;
+            let paket = document.getElementById("paket").value;
+
+            let wa = `https://wa.me/6283894460623?text=Halo, saya ${nama}, usia ${usia}, ingin daftar paket ${paket}.`;
+
+            window.open(wa, "_blank");
+        });
+
+        // Login dummy
+        document.getElementById("loginForm").onsubmit = function(e) {
+            e.preventDefault();
+            let user = document.getElementById("user").value;
+            let pass = document.getElementById("pass").value;
+
+            if (user && pass) {
+                document.getElementById("dashboard").style.display = "block";
+                document.getElementById("namaMember").innerText = user;
+                window.location = "#dashboard";
+            } else {
+                alert("Isi username & password!");
+            }
+        };
+
+        // Absen
+        function absen() {
+            document.getElementById("statusAbsen").innerText = "Absen berhasil ✔";
+        }
+
+        // Logout
+        function logout() {
+            document.getElementById("dashboard").style.display = "none";
+            window.location = "#login";
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
